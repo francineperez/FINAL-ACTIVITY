@@ -1,0 +1,61 @@
+# Create the following data structures based on the given scenarios.
+
+# A tuple of 5 favorite fruits
+fruits = ("apple", "banana", "kiwi", "grapes", "cherry")
+print(fruits)
+
+# A list of 5 daily tasks
+daily_tasks = ["Fix the bed", "Eat breakfast",
+               "Take a bath", "Tidy up", "Do housechores"]
+print(daily_tasks)
+
+# A set of unique numbers from this
+# list: [1, 2, 2, 3, 4, 4, 5]
+numbers = set([1, 2, 2, 3, 4, 4, 5])
+print(numbers)
+
+# A dictionary with keys: "name", "age",
+student = {
+    "name": "Francine Perez",
+    "age": 22,
+    "course": "BSIT"
+}
+print(student)
+
+# Instructions: Perform the following operations:
+
+# List Tasks:
+
+list = ["Fix the bed", "Eat breakfast",
+        "Take a bath", "Tidy up", "Do housechores",]
+
+# Add a new task
+list.append('Eat lunch')
+# Remove one task
+list.remove(' Do housechores')
+# Sort the list
+list.sort()
+print('Updated daily task: ', list)
+
+# Tuple Tasks:
+
+# What happends? Python will says 'TypeError'
+# Explain. - Tuples are immutable, so you cannot change their items once they are created.
+
+# Set Tasks:
+# Add a number
+numbers.add(7)
+# Remove a number
+numbers.remove(2)
+# Show how duplicates are removed
+print('numbers')
+
+# Dictionary Tasks:
+# Dictionary Tasks:
+# Add a new key "grade"
+student['grade'] = '90'
+# Update "age"
+student['age'] = 22
+# Show how duplicates are removed
+for key, value in student.items():
+    print(f"{key}: {value}")
